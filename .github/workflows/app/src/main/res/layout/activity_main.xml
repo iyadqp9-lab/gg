@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="iyad aziez game mapper"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="الخطوات: فعّل الصلاحيتين ثم اضغط تشغيل"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnOverlayPerm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. تفعيل صلاحية الظهور فوق التطبيقات"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnAccessibilityPerm"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. تفعيل خدمة إمكانية الوصول (اللمس)"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnStartMapper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="تشغيل الأزرار العائمة"
+        android:backgroundTint="#2E7D32"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnStopMapper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="إيقاف وإخفاء الأزرار"
+        android:backgroundTint="#C62828"
+        android:textColor="#FFFFFF" />
+
+</LinearLayout>
