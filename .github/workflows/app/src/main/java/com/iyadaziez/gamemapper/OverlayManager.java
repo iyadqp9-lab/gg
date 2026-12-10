@@ -2,6 +2,7 @@ package com.iyadaziez.gamemapper;
 
 import android.content.Context;
 import android.graphics.PixelFormat;
+import android.os.Build;
 import android.view.Gravity;
 import android.view.KeyEvent;
 import android.view.LayoutInflater;
@@ -16,7 +17,7 @@ public class OverlayManager {
 
     private final Context context;
     private final WindowManager windowManager;
-    private final List<View> overlayViews = new ArrayList<>();
+    private final List<View> overlayViews = new ArrayList<View>();
 
     public OverlayManager(Context context) {
         this.context = context;
@@ -34,16 +35,21 @@ public class OverlayManager {
         addFloatingButton("F", KeyEvent.KEYCODE_F, 720, 320);
     }
 
+    @SuppressWarnings("deprecation")
     public void addFloatingButton(String label, final int keyCode, int startX, int startY) {
         LayoutInflater inflater = LayoutInflater.from(context);
         final View view = inflater.inflate(R.layout.overlay_button, null);
-        TextView tvLabel = view.findViewById(R.id.tvKeyLabel);
+        TextView tvLabel = (TextView) view.findViewById(R.id.tvKeyLabel);
         tvLabel.setText(label);
+
+        int layoutFlag = (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O)
+                ? WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
+                : WindowManager.LayoutParams.TYPE_PHONE;
 
         final WindowManager.LayoutParams params = new WindowManager.LayoutParams(
                 WindowManager.LayoutParams.WRAP_CONTENT,
                 WindowManager.LayoutParams.WRAP_CONTENT,
-                WindowManager.LayoutParams.TYPE_PHONE,
+                layoutFlag,
                 WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE,
                 PixelFormat.TRANSLUCENT
         );
@@ -95,4 +101,4 @@ public class OverlayManager {
         overlayViews.clear();
         KeyMapperService.keyCoordinates.clear();
     }
-  }
+                          }
