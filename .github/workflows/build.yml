@@ -30,10 +30,10 @@ jobs:
         with:
           gradle-version: '7.5.1'
 
-      - name: Generate Wrapper & Build Debug APK
+      - name: Build Debug APK
         run: |
-          gradle wrapper --gradle-version 7.5.1
-          ./gradlew assembleDebug --stacktrace
+          ls -la
+          gradle assembleDebug --stacktrace --rerun-tasks
 
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
