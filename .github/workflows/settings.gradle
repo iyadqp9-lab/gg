@@ -1,0 +1,2 @@
+rootProject.name = "iyad aziez game mapper"
+include ':app'
