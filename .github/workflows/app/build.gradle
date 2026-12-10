@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.iyadaziez.gamemapper'
+    compileSdk 24
+
+    defaultConfig {
+        applicationId "com.iyadaziez.gamemapper"
+        minSdk 24
+        targetSdk 24
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
