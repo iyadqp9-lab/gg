@@ -11,7 +11,7 @@ import java.util.Map;
 public class KeyMapperService extends AccessibilityService {
 
     public static KeyMapperService instance;
-    public static Map<Integer, float[]> keyCoordinates = new HashMap<>();
+    public static Map<Integer, float[]> keyCoordinates = new HashMap<Integer, float[]>();
 
     @Override
     protected void onServiceConnected() {
@@ -62,4 +62,4 @@ public class KeyMapperService extends AccessibilityService {
 
         dispatchGesture(gestureBuilder.build(), null, null);
     }
-  }
+            }
