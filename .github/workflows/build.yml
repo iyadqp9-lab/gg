@@ -19,10 +19,11 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Install Android 7 (API 24) & Build Tools
+      - name: Install Android SDK 33 & Build Tools
         run: |
-          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
-          $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager "platforms;android-24" "build-tools;30.0.3"
+          SDK_BIN=$(find $ANDROID_HOME -name "sdkmanager" | head -n 1)
+          yes | $SDK_BIN --licenses > /dev/null || true
+          $SDK_BIN "platforms;android-33" "build-tools;33.0.2"
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
