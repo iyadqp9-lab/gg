@@ -41,7 +41,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="تشغيل الأزرار العائمة"
-        android:backgroundTint="#2E7D32"
+        android:background="#2E7D32"
         android:textColor="#FFFFFF"
         android:layout_marginBottom="12dp" />
 
@@ -50,7 +50,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="إيقاف وإخفاء الأزرار"
-        android:backgroundTint="#C62828"
+        android:background="#C62828"
         android:textColor="#FFFFFF" />
 
 </LinearLayout>
