@@ -20,10 +20,10 @@ public class MainActivity extends Activity {
 
         overlayManager = new OverlayManager(this);
 
-        Button btnOverlay = findViewById(R.id.btnOverlayPerm);
-        Button btnAccess = findViewById(R.id.btnAccessibilityPerm);
-        Button btnStart = findViewById(R.id.btnStartMapper);
-        Button btnStop = findViewById(R.id.btnStopMapper);
+        Button btnOverlay = (Button) findViewById(R.id.btnOverlayPerm);
+        Button btnAccess = (Button) findViewById(R.id.btnAccessibilityPerm);
+        Button btnStart = (Button) findViewById(R.id.btnStartMapper);
+        Button btnStop = (Button) findViewById(R.id.btnStopMapper);
 
         btnOverlay.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -69,4 +69,4 @@ public class MainActivity extends Activity {
             }
         });
     }
-                                            }
+            }
